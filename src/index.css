@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', 'Plus Jakarta Sans', sans-serif;
+    color: #1E293B;
+    background-color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-full font-semibold text-sm transition-all duration-200 hover:bg-primary-dark hover:shadow-lg hover:shadow-blue-200 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply border border-slate-border text-slate-headline px-6 py-3 rounded-full font-semibold text-sm transition-all duration-200 hover:border-primary hover:text-primary hover:bg-primary-light;
+  }
+
+  .section-label {
+    @apply text-primary text-xs font-semibold tracking-widest uppercase mb-3;
+  }
+
+  .section-heading {
+    @apply text-slate-headline font-bold text-3xl md:text-4xl lg:text-5xl leading-tight;
+  }
+
+  .section-subtext {
+    @apply text-slate-body text-base md:text-lg leading-relaxed;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl border border-slate-border p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+  }
+
+  .icon-wrap {
+    @apply w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-primary;
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    background: linear-gradient(135deg, #2563EB, #7C3AED);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
